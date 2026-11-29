@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-# Generated: 29/11/2026, 04:47:55
+# Generated: 29/11/2026, 10:54:13
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6752015acf084572a08dfe21796f8b45:ff823ddbe5625c35d3e93f0ed4520115
@@ -8798,18 +8798,21 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Life_BTS/WDVLive/index.mpd
 #EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Telangana_BTS/WDVLive/index.mpd
 
-#EXTINF:-1 tvg-id="ev-0.2707885533045966" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",2nd Test - Day 3 - 29 Nov 2026 [ENG] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795950719~acl=/*~id=51030341094129263822226477338506~hmac=48d4241b9d3703d9fa5f60417a4a8e616b370a4fbcf1fe8a06612bb357e59252
+#EXTINF:-1 tvg-id="ev-0.08356478048350713" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",2nd Test - Day 3 - 29 Nov 2026 [ENG] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795972626~acl=/*~id=48283863214498460265328981261946~hmac=f2b737c2098121d1f5527366e077285c38c9044802d425ac3a4b49fa020124ca
 
-#EXTINF:-1 tvg-id="ev-0.7486311442277775" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",2nd Test - Day 3 - 29 Nov 2026 [HIN] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795950719~acl=/*~id=51030341094129263822226477338506~hmac=48d4241b9d3703d9fa5f60417a4a8e616b370a4fbcf1fe8a06612bb357e59252
+#EXTINF:-1 tvg-id="ev-0.45934239121860176" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",2nd Test - Day 3 - 29 Nov 2026 [HIN] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795972626~acl=/*~id=48283863214498460265328981261946~hmac=f2b737c2098121d1f5527366e077285c38c9044802d425ac3a4b49fa020124ca
 
-#EXTINF:-1 tvg-id="ev-0.9571442360127648" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",2nd Test - Day 3 - 29 Nov 2026 [TAM] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795950719~acl=/*~id=51030341094129263822226477338506~hmac=48d4241b9d3703d9fa5f60417a4a8e616b370a4fbcf1fe8a06612bb357e59252
+#EXTINF:-1 tvg-id="ev-0.4877948087964298" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",2nd Test - Day 3 - 29 Nov 2026 [TAM] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795972626~acl=/*~id=48283863214498460265328981261946~hmac=f2b737c2098121d1f5527366e077285c38c9044802d425ac3a4b49fa020124ca
 
-#EXTINF:-1 tvg-id="ev-0.4325824161446862" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",2nd Test - Day 3 - 29 Nov 2026 [TEL] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795950719~acl=/*~id=51030341094129263822226477338506~hmac=48d4241b9d3703d9fa5f60417a4a8e616b370a4fbcf1fe8a06612bb357e59252
+#EXTINF:-1 tvg-id="ev-0.7863585222972934" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",2nd Test - Day 3 - 29 Nov 2026 [TEL] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795972626~acl=/*~id=48283863214498460265328981261946~hmac=f2b737c2098121d1f5527366e077285c38c9044802d425ac3a4b49fa020124ca
 
-#EXTINF:-1 tvg-id="ev-0.2718012818225677" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",2nd Test - Day 3 - 29 Nov 2026 [KAN] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795950719~acl=/*~id=51030341094129263822226477338506~hmac=48d4241b9d3703d9fa5f60417a4a8e616b370a4fbcf1fe8a06612bb357e59252
+#EXTINF:-1 tvg-id="ev-0.23793493351781014" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg",2nd Test - Day 3 - 29 Nov 2026 [KAN] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795972626~acl=/*~id=48283863214498460265328981261946~hmac=f2b737c2098121d1f5527366e077285c38c9044802d425ac3a4b49fa020124ca
+
+#EXTINF:-1 tvg-id="ev-0.5927899994074637" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg",BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG] - DP World Tour
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795972626~acl=/*~id=48283863214498460265328981261946~hmac=f2b737c2098121d1f5527366e077285c38c9044802d425ac3a4b49fa020124ca
 
