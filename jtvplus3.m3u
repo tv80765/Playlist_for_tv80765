@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-# Generated: 6/12/2026, 02:36:10
+# Generated: 6/12/2026, 08:26:56
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6752015acf084572a08dfe21796f8b45:ff823ddbe5625c35d3e93f0ed4520115
@@ -8791,18 +8791,6 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Life_BTS/WDVLive/index.mpd
 #EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Telangana_BTS/WDVLive/index.mpd
 
-#EXTINF:-1 tvg-id="ev-0.7936078768429781" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [ENG] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
-https://sonyeventsglobal.akamaized.net/hls/live/2120302/UFC_UFCF0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796547654~acl=/*~id=95362346703459784214983634604807~hmac=69aba9a1bf3c1ab438e062808fbd9c9a6b26caa11fc50528cc0a9eb02f13d52b
-
-#EXTINF:-1 tvg-id="ev-0.7727618281155746" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [HIN] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/UFC_UFCF0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796547654~acl=/*~id=95362346703459784214983634604807~hmac=69aba9a1bf3c1ab438e062808fbd9c9a6b26caa11fc50528cc0a9eb02f13d52b
-
-#EXTINF:-1 tvg-id="ev-0.3587844161114655" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TAM] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/UFC_UFCF0512/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796547654~acl=/*~id=95362346703459784214983634604807~hmac=69aba9a1bf3c1ab438e062808fbd9c9a6b26caa11fc50528cc0a9eb02f13d52b
-
-#EXTINF:-1 tvg-id="ev-0.5018732554390851" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [TEL] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/UFC_UFCF0512/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796547654~acl=/*~id=95362346703459784214983634604807~hmac=69aba9a1bf3c1ab438e062808fbd9c9a6b26caa11fc50528cc0a9eb02f13d52b
-
-#EXTINF:-1 tvg-id="ev-0.32377595654439084" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030651/179641020187282_UFC_Fight_Night_Adesanya_vs_kopylov_landscape_thumb.jpg",UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026 [KAN] - UFC Fight Night - Israel Adesanya vs Roman Kopylov
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/UFC_UFCF0512/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796547654~acl=/*~id=95362346703459784214983634604807~hmac=69aba9a1bf3c1ab438e062808fbd9c9a6b26caa11fc50528cc0a9eb02f13d52b
+#EXTINF:-1 tvg-id="ev-0.3974351176359886" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030430/1796113978639310_DP-World_27_Australian-Open_Day-4_landscape_thumb.jpg",Capital.com Australian Open - Day 4 - 6 Dec 2026 [ENG] - DP World Tour
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Cap0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796568827~acl=/*~id=85764555256180821506139216388423~hmac=e1564e6698b092dab7d000a98701de854afd2d7abe5bc840c7cbbfbd55d4a6c9
 
