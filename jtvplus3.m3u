@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://avkb.short.gy/jioepg.xml.gz"
-# Generated: 10/12/2026, 20:29:54
+# Generated: 11/12/2026, 13:02:50
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6752015acf084572a08dfe21796f8b45:ff823ddbe5625c35d3e93f0ed4520115
@@ -8805,15 +8805,6 @@ https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Life_BTS/WDVLive/index.mpd
 #EXTHTTP:{"cookie":"","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ETV_Telangana_BTS/WDVLive/index.mpd
 
-#EXTINF:-1 tvg-id="ev-0.7279270542070837" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg",Chennaiyin FC vs Churchill Brothers FC - 10 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2094587/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5
-
-#EXTINF:-1 tvg-id="ev-0.48496276800822047" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg",Chennaiyin FC vs Churchill Brothers FC - 10 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5
-
-#EXTINF:-1 tvg-id="ev-0.9825056939064715" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030346/1796024562745426_ISL26_ChennaiyinFC_vs_Churchill_BrothersFC_landscape_thumb.jpg",Chennaiyin FC vs Churchill Brothers FC - 10 Dec 2026 [TAM] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive1012/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5
-
-#EXTINF:-1 tvg-id="ev-0.9264883253219769" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179556368000042_UECL26_MD5_FC_Kairat_Almaty_vs_Universitatea_Craiova_live_landscape_thumb.jpg",FC Kairat Almaty vs Universitatea Craiova - MD 5 - 10 Dec 2026 [ENG] - UEFA Conference League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2018458/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796957825~acl=/*~id=13594878531548203196476441863476~hmac=0fb98ede3777fb9b83849cd0f7609460ad62c769a6733d945f17d8697c55b9a5
+#EXTINF:-1 tvg-id="ev-0.6475253229939326" group-title="LIVE SPORTS | STREAMX" group-logo="https://i.postimg.cc/3xnDC1d6/live-sports.png" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030955/1796970598916337_AWCU19_11Dec_Pakistan_vs_Thailand_live_landscape_thumb.jpg",Pakistan vs Thailand - 11 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2018457/Criclive1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797017212~acl=/*~id=25097929905393054481736936168349~hmac=6770702aeda6fdcb0740fd8e146beb3c95b589ddbd6e6f15391aaaa5fa278dda
 
