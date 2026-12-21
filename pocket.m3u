@@ -245,43 +245,43 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ABPNadu_MOB/WDVLive/index.mpd?__hdnea__=s
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
 #KODIPROP:inputstream.adaptive.license_key=06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba,45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1797823794~exp=1797845394~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=a6c2edf8eb206d0f797c19ed5876dde666768fcdd32fe203996fca189360ee44
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1797845289~exp=1797866889~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=db751d7209af4681775f4803fefa283f6ecc3ec132610919e952256ab1c94b69
 
 #EXTINF:-1 tvg-id="ts235" group-title="Sports" tvg-logo="https://tatalogo.pages.dev/235.png",Star Sports 2 HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b99144f27b865d6ba1007fead82b2783:b2f10f09a771327b9bc69484d78e4595,c1ea31b9099b5030b14b67b41dc547d2:db74fb55442bc9cf7e8e9f364b3fe37f
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd?__hdnea__=st=1797823795~exp=1797845395~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=303aa0537cb057a06f8d4c90a45b0c0aa5d6b838987b2da0942a942919f4a0f0
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd?__hdnea__=st=1797845289~exp=1797866889~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=92c35b2c7535297a7bd47f90d60c527077552ce63df75ba5e6c64aec3b82658d
 
 #EXTINF:-1 tvg-id="ts664" group-title="Sports" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-31405-jm2isen4-v1/imageContent-31405-jm2isen4-m1.png",Star Sports 3
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2904732c8fb55ebeaa0f59316916997e:f69101b71872dcfb2cd1987d3773c0f4,82dc7db814ef5165a3d93102f40a5142:f767c4c59fbfeaf84754994a0ed5dc8b
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1797823795~exp=1797845395~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=6fb8cabf94d3fd9d3a8dbee4bdb5616d261453ae8529950d6715e43759475212
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd?__hdnea__=st=1797845289~exp=1797866889~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=c8f5c550d473811e49021cdc1e44399d5834db3580a28b836c4e959948971206
 
 #EXTINF:-1 tvg-id="ts1909" group-title="Sports" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/SS1TAMHD_Thumbnail-v1/SS1TAMHD_Thumbnail.png",Star Sports 1 Tamil HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1e9099af7f025ad6b3fd363bb2db8faf:c45a762695c40f6675b8b56ac50e97a5,439d31fa05525a99b856e852d035023b:83728b98188b1fa8bf69509e1796fb27
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797823795~exp=1797845395~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=cde7ad8dfee1a8c9c540c1571de12cbaf059238794624a9b597e7f39cfe15832
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797845289~exp=1797866889~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=9151f0d62a681507a56bc51e25d17253bbcbaa9f4e4e7831bb88a5e618b31f7c
 
 #EXTINF:-1 tvg-id="ts1908" group-title="Sports" tvg-logo="https://i.ibb.co/B26cyzHQ/Picsart-25-09-02-15-54-57-364.png",Star Sports 2 Tamil HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=92cfd893ab8551d59a773afce91fc790:906e0d6c4accf6bdaad9a6167f8ae53a,bd9dfd385dbc56a99a048f88d3828571:eecf613dad0b8250ffaddc7ba86be68b
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797823795~exp=1797845395~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=e4035d866c53fc432e39c047526e736646cb33d4235da77b2aa1a2c4f8f2d827
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1797845289~exp=1797866889~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=6363eb9766ee64def262d05f6da2feaf944980cacf4ed4b52febebdec6eab452
 
 #EXTINF:-1 tvg-id="460" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-7891-j75vq7k0-v1/imageContent-7891-j75vq7k0-m1.PNG" group-title="Sports",Star Sports 1 Select HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc04426ac28359a7b620934ddbbecb7c:0074c460557b1f21a60fa0aada550e3a,8fc8499852ea5182b2a9307bd921cea1:c0ff2fbd59e26d6633f98af470c4d7b6
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd?__hdnea__=st=1797823795~exp=1797845395~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=dc86871d8a70224a3ff5c2efe40b85b7b8a1bfde86f3bf8f8ec9254387957b58
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd?__hdnea__=st=1797845289~exp=1797866889~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=26c3c5096af2659c0ec835961438223732d8b62d946af86f6dfe3e9249afd89f
 
 #EXTINF:-1 tvg-id="461" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-11791-j9kyqpy8-v1/imageContent-11791-j9kyqpy8-m1.png" group-title="Sports",Star Sports 2 Select HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2c443dffefb256a5b7a1364cc4af3529:1d78f35200eb5977a95de669788cf128,25fbb2a932b25e9aacae947b2f873d3c:ac6a6a416b9d26be6819e80c2fe5d39f
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd?__hdnea__=st=1797823795~exp=1797845395~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=d21cae21cc7b66e6d3ea08f3bc865acabc326522d4ceecb7753633ec8e720072
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd?__hdnea__=st=1797845289~exp=1797866889~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=e7c7210e3f71a9eabb8d63efcbc6b9dd018d616a563c2bb40477adffa6f0dec0
 
 #EXTINF:-1 tvg-id="162" tvg-logo="https://tatalogo.pages.dev/81.png" group-title="Sports", Sony Sports Ten 1 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
@@ -354,7 +354,7 @@ https://livestream.sunnxt.com/e3eccb3f250a4ca8826e42914b2322a6/ChuttiTV_IN_index
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
 https://jiotvmblive.cdn.jio.com/bpk-tv/Disney_Channel_MOB/WDVLive/index.mpd?__hdnea__=st=1797816714~exp=1797903114~acl=/*~hmac=0c3b3dc7436f20933509c29c4d3466f4fc4df2fecace2976ee3d3a697215c1f5
 
-#EXTINF:-1 tvg-id="1374" group-title="Kids" tvg-logo="https://tatalogo.pages.dev/144.png",Disney Junior
+#EXTINF:-1 tvg-id="1374" group-title="Kids" tvg-logo="https://tatalogo.pages.dev/144.png",Disney Jr
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=dc58701aca975baeaa8d731ec7b00dbd:13f38f689564ca2b1f9c26f1b3b4b41a,21c8eb93659554ff9d7714a75c92cf21:da749282c4d2f860dd399769b1295783
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
@@ -385,8 +385,10 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Nick_Junior_MOB/WDVLive/index.mpd?__hdnea
 https://wbd.skandha.tv/Kids/Kids.isml/.mpd
 
 #EXTINF:-1 tvg-id="872" group-title="Kids" tvg-logo="https://tatalogo.pages.dev/45.png",Sony YAY!
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d47f3928511059edaf93dd22bee23d37:f6adc793045dc831d82c2ea9f999bbc9
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.5 (Linux;Android 13) ygx/69.1 ExoPlayerLib/824.0
-https://jiotvmblive.cdn.jio.com/bpk-tv/SonyYAYHin_MOB/Fallback/index.m3u8?__hdnea__=st=1797748412~exp=1797834812~acl=/*~hmac=36a51d74f4f37125293c16210d66fbdcd0dba12ed91cd2dc7a687b2a2e757c0a
+https://jiotvmblive.cdn.jio.com/bpk-tv/SonyYAYBen_MOB/WDVLive/index.mpd?__hdnea__=st=1797816714~exp=1797903114~acl=/*~hmac=0c3b3dc7436f20933509c29c4d3466f4fc4df2fecace2976ee3d3a697215c1f5
 
 #EXTINF:-1 tvg-id="1226" group-title="Kids" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/NickHDPlus_Thumbnail_c2d3ac26-019f-4f66-9dec-8c1228f92ddf.png",Nick HD+
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -847,9 +849,6 @@ https://xtream.kbhub.online/live/kblivetv/kblivetv/158442.ts
 http://clientportal.link/live/eGiQDv9yNn3753/YYmZsQ1288/130075.ts
 #EXTINF:-1 tvg-id="CRE" tvg-name="Cricbuzz" tvg-logo="https://i.postimg.cc/tRhBGJvV/STABLE-SPORTS2.png" group-title="Sports",Cricbuzz 2
 http://clientportal.link/live/eGiQDv9yNn3753/YYmZsQ1288/130074.ts
-
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://static.sky.co.nz/sky/channel-logos/051_sky_sport_2_logo_stack_rgb.png" group-title="Sports",Sky Sport 2
-http://threwxpx.icelil.com:80/live/0895344313977/106D9D704756/490346.m3u8
 
 #EXTINF:-1 tvg-id="ten_cricket" tvg-name="SONY TEN Cricket" tvg-logo="https://images.toffeelive.com/images/program/301891/logo/240x240/mobile_logo_578686001735197654.png" group-title="Sports",SONY TEN Cricket
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
@@ -2626,7 +2625,7 @@ http://hlsstream.apcloud.in/aptv/aptv/index.m3u8
 #EXTINF:-1 tvg-id="MOVIESPHERE.us" tvg-logo="https://db6iftd8li11q.cloudfront.net/Moviesphere/MovieSphere_LG_White_800x200.png" group-title="Extras", MovieSphere by Lionsgate
 https://amg00353-lionsgatestudios-amg00353c2-tclideo-na-2304.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-moviesphere-tclideona/playlist.m3u8
 
-#EXTINF:-1 tvg-id="OuterSphere.pluto" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Outersphere/Outersphere_log.png" group-title="Extras", Outersphere
+#EXTINF:-1 tvg-id="OuterSphereByLionsgate.us" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Outersphere/Outersphere_log.png" group-title="Extras", Outersphere
 https://amg00353-amg00353c17-lg-us-6063.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-outersphere-lgus/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HerSphere.us" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/hersphere/HerSphere_LGLaunch_Guide_Logo_White_Stacked_800x200.png" group-title="Extras", Hersphere
@@ -2635,19 +2634,18 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-hersphere-lgu
 #EXTINF:-1 tvg-id="MiramaxMovieChannel.us" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ee/Miramax_Television.png/revision/latest?cb=20121215093325" group-title="Extras", Miramax
 https://linear-798.frequency.stream/mt/plex/798/hls/master/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MovieSphereGold.us" tvg-name="Moviesphere Free" tvg-logo="https://images.samsung.com/is/image/samsung/assets/au/tvs/smart-tv/samsung-tv-plus/all-channels/Moviesphere-Free_SamsungAsset_Logo_1000x1000_C_White.png" group-title="Extras",Moviesphere Free
+#EXTINF:-1 tvg-id="MOVIESPHERE.us" tvg-name="Moviesphere Free" tvg-logo="https://images.samsung.com/is/image/samsung/assets/au/tvs/smart-tv/samsung-tv-plus/all-channels/Moviesphere-Free_SamsungAsset_Logo_1000x1000_C_White.png" group-title="Extras",Moviesphere Free
 https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
 
 #EXTINF:-1  tvg-id="FilmRiseFreeMovies.us" tvg-logo="https://preview-amagistv-amg02042-cloudport.now.amagi.tv/Images/S3/FMPLOGOLG.png" group-title="Extras", Free Movies Plus
 https://d2yaaxnxz01h53.cloudfront.net/playlist/amg02042-ottstudiofast-freemoviesplus-lgus/playlist.m3u8
 
-#EXTINF:-1 channel-id="CineLife.us" tvg-logo="https://i.ibb.co/LZTD9gt/Cinelife.jpg" group-title="Extras", CineLife
-https://magnolia-cinelife.amagi.tv/hls/amagi_hls_data_magnoliaA-cinelife-oando/CDN/playlist.m3u8
-
 #EXTINF:-1 channel-id="hallmark_hits" channel-number="9001" tvg-id="hallmark_hits" tvg-name="Non-Stop Hallmark Hits" tvg-logo="https://raw.githubusercontent.com/kineticman/hallmark-epg/main/logos/hits_improved.png" group-title="Extras" tvc-guide-categories="Movie" tvc-guide-genres="Drama",Non-Stop Hallmark Hits
 https://crwn-hits.akamaized.net/hls/playlist.m3u8
 #EXTINF:-1 channel-id="hallmark_romcoms" channel-number="9002" tvg-id="hallmark_romcoms" tvg-name="Non-Stop Rom-Coms" tvg-logo="https://raw.githubusercontent.com/kineticman/hallmark-epg/main/logos/romcoms_improved.png" group-title="Extras" tvc-guide-categories="Movie" tvc-guide-genres="Drama",Non-Stop Rom-Coms
 https://crwn-nsrc.akamaized.net/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="HallmarkMoviesandMore.us" tvg-name="Hallmark Movies & More" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/hallmark_movies_more._SL500_FMpng_.png" group-title="Extras",Hallmark Movies & More
+https://pb-clwlfvkqpn19r.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-clwlfvkqpn19r/71857c65-d7a6-4a12-af93-417883b6947b/3.m3u8
 
 #EXTINF:-1  tvg-id="" group-title="Extras" tvg-logo="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&Quality=85&ImageId='10089891'&EntityType='Item'&EntityId='558278'&Width=62&Height=59", MasterChef
 https://tglmp03.akamaized.net/out/v1/5623928a97774b698b3404a843a827d6/manifest.mpd
@@ -2683,8 +2681,14 @@ https://amg00461-eone-amg00461c1-vizio-us-5752.playouts.now.amagi.tv/playlist/am
 #EXTINF:-1 tvg-logo="https://images.vizio.com/v4/btv/1/1735730150/1/267/150/0.jpg" group-title="Extras",Storage Wars by A&E
 https://4f756c5c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fU3RvcmFnZVdhcnNfSExT/playlist.m3u8
 
-#EXTINF:-1  tvg-name="MGMPresents.us" tvg-id="5263332f746c6b1bed25aa6c105a79d9" tvg-logo="https://images.sr.roku.com/idType/roku/context/trc/id/5263332f746c6b1bed25aa6c105a79d9/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1747061592882_MGMPresents_HUDLogo_Centered_260x147.png" group-title="Extras",MGM Presents
-https://jmp2.uk/rok-5263332f746c6b1bed25aa6c105a79d9.m3u8
+#EXTINF:-1 tvg-id="FE688274" tvg-logo="https://tcl-channel-cdn.ideonow.com/static/channel/FE688274/10795515506203094-MGMPresents__SC_logo_color.png" group-title="Extras",MGM Presents
+https://linear-1071.frequency.stream/dist/tcltv/1071/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="FE862440" tvg-logo="https://tcl-channel-cdn.ideonow.com/static/channel/FE862440/10795434895396689-MGM_Presents_Action__SC_logo_color.png" group-title="Extras",MGM Presents Action
+https://linear-1147.frequency.stream/dist/tcltv/1147/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="AtTheMovies.us" tvg-name="At the Movies" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/Freevee_AtTheMovies_1920x1080._SL500_FMpng_.png" group-title="Extras",At the Movies
+https://s10host1.localnow.api.cms.amdvids.com/v1/manifest/c189661feba961c19bc5fb60b57879ee9b84548a/config12/45fdab48-3b76-478b-b520-86c2939d0c0c/3.m3u8
+
 #EXTINF:-1  tvg-name="Movie Hub" tvg-id="d32267711c6a5cf36520716c96b5b3fa" tvg-logo="https://images.sr.roku.com/idType/roku/context/trc/id/d32267711c6a5cf36520716c96b5b3fa/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1741793656039_Movie_Hub_260x147.png" group-title="Extras",Movie Hub
 https://jmp2.uk/rok-d32267711c6a5cf36520716c96b5b3fa.m3u8
 #EXTINF:-1  tvg-name="Movie Hub Action" tvg-id="c5cbd4129753f5732d7160596440404f" tvg-logo="https://images.sr.roku.com/idType/roku/context/trc/id/c5cbd4129753f5732d7160596440404f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1741793611093_Movie_Hub_Action_260x147.png" group-title="Extras",Movie Hub Action
@@ -2692,11 +2696,11 @@ https://jmp2.uk/rok-c5cbd4129753f5732d7160596440404f.m3u8
 #EXTINF:-1  tvg-name="My Time Movie Network" tvg-logo="https://images.sr.roku.com/idType/roku/context/trc/id/be3c81de355c56f89cbf99301735cfd2/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1654727499791_MyTime_Roku_ChannelLogos_260x147.png" group-title="Extras",My Time Movie Network
 https://jmp2.uk/rok-be3c81de355c56f89cbf99301735cfd2.m3u8
 #EXTINF:-1 tvg-name="Lionsgate Network" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/94414bbf0f694f521a8f5fea5ca4e1f6/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1787161751909_lionsgate_network_logo_hud.png" group-title="Extras",Lionsgate Network
-https://aka-live1050.delivery.roku.com/356588e6-ed76-4c21-9d31-d37a12ca86ed/t2-origin/out/v1/live.m3u8
+https://amg00353-amg00353c94-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00353-amg00353c94-amgplt0023/playlist.m3u8
 #EXTINF:-1  tvg-name="FilmRiseFreeMovies.us" tvg-id="d6f71998860459eca1bed73db5988330" tvg-logo="https://images.sr.roku.com/idType/roku/context/trc/id/d6f71998860459eca1bed73db5988330/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1673451464197_FilmRise_FreeMovies_260x147.png" group-title="Extras",FilmRise Free Movies
 https://jmp2.uk/rok-d6f71998860459eca1bed73db5988330.m3u8
 #EXTINF:-1  tvg-name="FilmRiseAction.us" tvg-id="0abef49cfd6759b18f2ce64290cbdda3" tvg-logo="https://images.sr.roku.com/idType/roku/context/trc/id/0abef49cfd6759b18f2ce64290cbdda3/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1673450513655_HUDidentifier_filmRiseAction.png" group-title="Extras",FilmRise Action
-https://jmp2.uk/rok-0abef49cfd6759b18f2ce64290cbdda3.m3u8
+https://d3f4oii5n0oeqi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_tcl-ams-aws/856e54ea-951e-4a36-984a-e16154594e4a/5.m3u8
 #EXTINF:-1 tvg-name="iShowSpeed TV" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/0597d2a4b388b1497a9bf48812e5d070/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1778863314015_ishowspeed_logo_hud.png" group-title="Extras",iShowSpeed TV
 https://aka-live1050.delivery.roku.com/e09f3dae-6cb5-4ce6-8640-72bc092d9d6b/t2-origin/out/v1/live.m3u8
 
@@ -3312,6 +3316,26 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zilmviiwo5/
 #KODIPROP:inputstream.adaptive.license_key=51a4a5ab615c381304b8dd795282fd7e:1e6f4096000b31668c11d5cd339d8cac
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fyfcwdbtmr/out/v1/02411c3777274c9eb5d572a0fb22a5b4/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://assets.stacktv.ca/wp-content/uploads/2023/09/disney-channel.png" group-title="English Channels",Disney Channel
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ff8085fd9469913a6f11fb3a4dd3a1be:2496ee469b2d1a19c22271a7b89c29e0
+https://tvcdn.tv.telia.lt/live/eds/Disney_Channel_H/DASH_5_CPIX_NPVR/Disney_Channel_H.mpd
+
+#EXTINF:-1 tvg-logo="https://assets.stacktv.ca/wp-content/uploads/2023/09/disney-junior.png" group-title="English Channels",Disney Jr.
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1ecc83e1cbb1f4c1bd3343845f55b361:560a022b2d0e0909420fd363101b2e3b
+https://tvcdn.tv.telia.lt/live/eds/Disney_Junior_H/DASH_5_CPIX_NPVR/Disney_Junior_H.mpd
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/s089BH5U928/maxresdefault.jpg" group-title="English Channels",FX Life
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=50bfec7c159eda56f8eb5e88945551b6:b0cb9ca0d5593cee5c1ed6dca3f69256
+https://tvcdn.tv.telia.lt/live/eds/FOXlife_H/DASH_5_CPIX_NPVR/FOXlife_H.mpd
+
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/3ev1UvrDUUaYWHBQ7hu4Vo3SpJ26biOf9jpzjWS8OC-yZq7L8reMD8Jn3P3Gj7UcqL548wQV=s900-c-k-c0x00ffffff-no-rj" group-title="English Channels",FX
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2325d4dfb34b1ce09743d6cd70e50f24:d70f31c9a198584abd89f9a8dad237b1
+https://tvcdn.tv.telia.lt/live/eds/Fox_H/DASH_5_CPIX_NPVR/Fox_H.mpd
 
 #EXTINF:-1 tvg-id="Sky.Three" group-title="English Channels" tvg-logo="https://contentful-images.digital.skyone.co.nz/v3/hf0kmuqe0d45/rDZKAkGfPc2wLVkwzBljr/b793a26e4f09fea4484c93bc41557ddc/Logo_image_-_default.png",Sky Three
 https://mediapackage-sky-three-source.fullscreen.nz/index.m3u8
